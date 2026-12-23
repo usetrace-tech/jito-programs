@@ -577,7 +577,7 @@ pub struct UpdateConfig<'info> {
     pub config: Account<'info, Config>,
 
     #[account(mut)]
-    pub authority: Signer<'info>,
+    pub authority: UncheckedAccount<'info>,
 }
 
 impl UpdateConfig<'_> {
